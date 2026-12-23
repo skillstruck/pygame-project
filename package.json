@@ -11,17 +11,18 @@
         "postinstall": "nuxt prepare"
     },
     "devDependencies": {
+        "vite": "^7.3.8",
         "@novnc/novnc": "^1.4.0",
         "@nuxt/devtools": "latest",
-        "@nuxt/test-utils": "3.13.1",
+        "@nuxt/test-utils": "^3.23.0",
         "@types/novnc__novnc": "^1.3.4",
         "@vue/test-utils": "2.4.6",
         "autoprefixer": "^10.4.19",
         "happy-dom": "14.12.3",
-        "nuxt": "^3.11.2",
+        "nuxt": "^3.21.11",
         "postcss": "^8.4.38",
         "tailwindcss": "^3.4.3",
-        "vitest": "1.6.1",
+        "vitest": "^3.2.7",
         "xterm": "^5.3.0",
         "xterm-addon-fit": "^0.8.0"
     }
